@@ -1,0 +1,15 @@
+2025-10-30 13:54:47,216 - INFO - Resolved localhost to 127.0.0.1
+2025-10-30 13:54:47,217 - INFO - Scanning 21 common ports on 127.0.0.1
+2025-10-30 13:54:47,218 - INFO - Starting scan of 21 ports on 127.0.0.1
+2025-10-30 13:54:48,241 - INFO - Scan completed in 1.02 seconds
+2025-10-30 13:54:48,242 - INFO - Found 0 open ports
+2025-10-30 13:57:49,715 - INFO - Resolved localhost to 127.0.0.1
+2025-10-30 13:57:49,715 - INFO - Scanning 21 common ports on 127.0.0.1
+2025-10-30 13:57:49,715 - INFO - Starting scan of 21 ports on 127.0.0.1
+2025-10-30 13:57:50,735 - INFO - Scan completed in 1.02 seconds
+2025-10-30 13:57:50,736 - INFO - Found 0 open ports
+2025-10-30 14:14:45,285 - INFO - Resolved localhost to 127.0.0.1
+2025-10-30 14:14:45,285 - INFO - Scanning 21 common ports on 127.0.0.1
+2025-10-30 14:14:45,286 - INFO - Starting scan of 21 ports on 127.0.0.1
+2025-10-30 14:14:46,309 - INFO - Scan completed in 1.02 seconds
+2025-10-30 14:14:46,310 - INFO - Found 0 open ports
